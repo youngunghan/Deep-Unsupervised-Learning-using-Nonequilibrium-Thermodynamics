@@ -2,7 +2,7 @@
 
 > **범위:** 학습된 MNIST 모델로 샘플을 생성하고, [scripts/infer.py](../../scripts/infer.py)의 inpainting/denoising 유틸을 사용하는 방법. 역방향 과정의 이론은 [explanation/diffusion-method.md](../explanation/diffusion-method.md) §4.
 > **대상:** 학습 후 생성/조건부 생성을 시도하는 개발자.
-> **상태:** 구현 반영 — 기준일 2026-06-17.
+> **상태:** 구현 반영 — 검증: 정적 코드 대조 — 기준일 2026-12-19 (기준 커밋 `fa1712e`).
 
 ## 1. 두 가지 샘플러 (중요)
 

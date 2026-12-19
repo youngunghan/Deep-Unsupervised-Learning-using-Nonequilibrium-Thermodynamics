@@ -2,7 +2,7 @@
 
 > **범위:** 주요 클래스·함수의 시그니처와 반환값. 동작·수식 설명은 [explanation/diffusion-method.md](../explanation/diffusion-method.md), 사용 예는 [how-to/](../how-to/).
 > **대상:** 코드를 직접 호출/확장하는 개발자.
-> **상태:** 구현 반영 — 기준일 2026-06-17.
+> **상태:** 구현 반영 — 검증: 정적 코드 대조 — 기준일 2026-12-19 (기준 커밋 `fa1712e`).
 
 ## 1. DiffusionModel ([networks/dpm.py](../../networks/dpm.py))
 

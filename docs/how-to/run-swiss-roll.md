@@ -2,7 +2,7 @@
 
 > **범위:** 2D Swiss Roll 토이 데모([scripts/test_swiss_roll.py](../../scripts/test_swiss_roll.py)) 실행·평가지표·시각화. 이 데모는 MNIST 모델과 **무관한 독립 구현**이며 논문에 더 충실하다(이유는 [explanation/diffusion-method.md](../explanation/diffusion-method.md) §6).
 > **대상:** 방법을 작은 데이터로 검증·시각화하려는 개발자.
-> **상태:** 구현 반영 — 기준일 2026-06-17.
+> **상태:** 구현 반영 — 검증: 정적 코드 대조 — 기준일 2026-12-19 (기준 커밋 `fa1712e`).
 
 ## 1. 실행
 

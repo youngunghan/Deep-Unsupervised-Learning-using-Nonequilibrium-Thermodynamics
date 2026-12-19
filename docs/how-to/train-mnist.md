@@ -2,7 +2,7 @@
 
 > **범위:** MNIST 이미지 모델([networks/dpm.py](../../networks/dpm.py) `DiffusionModel`)의 학습 실행·재개·하이퍼파라미터 변경. 방법론 설명은 [explanation/diffusion-method.md](../explanation/diffusion-method.md), 인자 명세는 [reference/configuration.md](../reference/configuration.md).
 > **대상:** 모델을 학습/튜닝하는 개발자.
-> **상태:** 구현 반영 — 기준일 2026-06-17.
+> **상태:** 구현 반영 — 검증: 정적 코드 대조 — 기준일 2026-12-19 (기준 커밋 `fa1712e`).
 
 ## 1. 기본 학습
 

@@ -2,7 +2,7 @@
 
 > **범위:** CLI 인자([options/train_options.py](../../options/train_options.py)·[scripts/test_swiss_roll.py](../../scripts/test_swiss_roll.py)), conda 환경, 셸 런처 설정. 사용 방법은 [how-to/train-mnist.md](../how-to/train-mnist.md).
 > **대상:** 학습을 설정·튜닝하는 개발자.
-> **상태:** 구현 반영 — 기준일 2026-06-17.
+> **상태:** 구현 반영 — 검증: 정적 코드 대조 — 기준일 2026-12-19 (기준 커밋 `fa1712e`).
 
 ## 1. CLI 인자 (train_options)
 
